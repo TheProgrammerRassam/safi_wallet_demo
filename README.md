@@ -50,7 +50,6 @@
 
 ## لقطات الشاشة | Screenshots
 
-الصور التالية موجودة في مجلد `screenshots/`، وتُعرض مباشرة في صفحة المستودع على GitHub. أُبقيت أسماء الملفات كما هي في المشروع.
 
 <p align="center">
   <img src="screenshots/00_final_login.png" alt="شاشة تسجيل الدخول النهائية | Final login screen" width="23%" />
@@ -208,7 +207,7 @@ safi_wallet_demo/
 
 ## Screenshots
 
-The screenshots below are stored in the `screenshots/` directory. Their filenames match the files in the project, so GitHub can render them directly in this README.
+
 
 <p align="center">
   <img src="screenshots/00_final_login.png" alt="Final login screen" width="23%" />
